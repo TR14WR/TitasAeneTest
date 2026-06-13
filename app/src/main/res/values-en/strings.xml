@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TitasAene</string>
+    <string name="game_title">TITAS AENE</string>
+    <string name="game_subtitle">Tactical roguelike prototype</string>
+
+    <string name="menu_start">Start game</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_achievements">Achievements</string>
+    <string name="menu_exit">Exit</string>
+    <string name="menu_glossary">Glossary</string>
+    <string name="menu_tutorial">Tutorial</string>
+    <string name="menu_hint">The unknown pursues you</string>
+
+    <string name="tutorial_title">Tutorial</string>
+    <string name="tutorial_progress">Step %1$d of %2$d</string>
+    <string name="tutorial_next">Next</string>
+    <string name="tutorial_prev">Back</string>
+    <string name="tutorial_start_practice">Practice in game</string>
+    <string name="tutorial_skip_to_practice">Skip to practice</string>
+    <string name="tutorial_done_title">Tutorial complete</string>
+    <string name="tutorial_done_body">You learned the basics. In the full run rooms are random, there are more enemies, and altars grant run-long prayers.</string>
+    <string name="tutorial_to_menu">To menu</string>
+    <string name="tutorial_play_full">Full game</string>
+
+    <string name="tutorial_slide1_title">Run goal</string>
+    <string name="tutorial_slide1_body">Clear as many rooms as you can without dying. Each room is a hex field with enemies, traps, and exits.</string>
+    <string name="tutorial_slide2_title">Move on the board</string>
+    <string name="tutorial_slide2_body">Tap a cell to step one hex toward it. You cannot pass through walls or lava (unless protected).</string>
+    <string name="tutorial_slide3_title">Study the enemy</string>
+    <string name="tutorial_slide3_body">Tap an enemy to highlight its attack zone. Check the threat first, then move.</string>
+    <string name="tutorial_slide4_title">Rooms and exits</string>
+    <string name="tutorial_slide4_body">Green entrance — back to the parent room. Yellow exits — left / right on the level tree. In practice, reach the yellow exit.</string>
+    <string name="tutorial_slide5_title">Ice</string>
+    <string name="tutorial_slide5_body">Blue ice: you skip your next turn. Enemies on ice freeze after moving but wake if you step on adjacent ice.</string>
+    <string name="tutorial_slide6_title">Grenades</string>
+    <string name="tutorial_slide6_body">Inventory slot at the bottom — throw mode: tap an item, then tap a cell in range.</string>
+    <string name="tutorial_slide7_title">Altar and gods</string>
+    <string name="tutorial_slide7_body">At an altar choose a prayer — a bonus for the whole run. After choosing, the altar disappears. See the Gods tab in the glossary.</string>
+    <string name="tutorial_slide8_title">Practice</string>
+    <string name="tutorial_slide8_body">A training room opens next. Hints at the bottom tell you what to do. You can return to the menu anytime.</string>
+
+    <string name="tutorial_practice_0">Take a step: tap a neighboring cell.</string>
+    <string name="tutorial_practice_1">Tap the red scout — see its attack zone.</string>
+    <string name="tutorial_practice_2">Make a safe step avoiding the threat.</string>
+    <string name="tutorial_practice_3">Tap the %1$s slot, then tap a cell to throw.</string>
+    <string name="tutorial_practice_4">Step on blue ice (skip a turn).</string>
+    <string name="tutorial_practice_5">Reach the yellow exit.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_neon_grid">Neon grid</string>
+    <string name="settings_haptics">Haptics (WIP)</string>
+    <string name="settings_field_animations">Field animations</string>
+    <string name="settings_neon_intensity">Neon intensity</string>
+    <string name="settings_dark_theme">Dark theme</string>
+    <string name="settings_language">Language</string>
+    <string name="language_ru">Russian</string>
+    <string name="language_en">English</string>
+
+    <string name="inv_grenade">Grenade</string>
+    <string name="inv_cryo">Cryo</string>
+    <string name="inv_molotov">Molotov</string>
+    <string name="inv_shock">Shock</string>
+    <string name="inv_exterminator">Istreb</string>
+    <string name="inv_stasis">Stasis</string>
+    <string name="inv_phase">Phase</string>
+
+    <string name="game_prayer_title">Gartuir Altar</string>
+    <string name="game_prayer_prompt">Choose a prayer:</string>
+    <string name="game_prayer_0">Imohvee: +1 grenade throw range</string>
+    <string name="game_prayer_1">Deus ex Machina: +2 inventory slots and 2 grenades</string>
+    <string name="game_prayer_2">Ariamis: resist lava and ice</string>
+
+    <string name="ending_dogma_title">Fortmarshall\'s Dogma</string>
+    <string name="true_the_war_what_killed_the_world">TITAS AENE is not a god\'s name or an army motto. It is the label on a vault the world forgot how to open.\n\nFortmarshall wrote: \"The true war is the one that killed the world.\" Not the battles on the surface, but what was buried beneath. The laboratory under the ruins is the last archive of a civilization we call ancient.\n\nYou descended here not for glory. Every room above is another layer of dust on the lie the world accepted as history. At the center lies the dogma tablet: the truth about who unleashed the war, erased the world, and left us living in a graveyard.\n\nNow the truth is in your hands.</string>
+    <string name="ending_choice_spread_truth">Leave the laboratory and spread the truth to the world.</string>
+    <string name="ending_choice_guard_secret">Destroy the data and stay in the laboratory to guard the secret.</string>
+    <string name="ending_result_spread_truth">You surfaced with Fortmarshall\'s tablet. The world will hear which war killed it — and who survived to hide it.</string>
+    <string name="ending_result_guard_secret">The data burned. You remain in the laboratory\'s silence — the last keeper of a secret the world may not be ready to accept.</string>
+
+    <string name="game_to_menu">Menu</string>
+    <string name="game_glossary">?</string>
+
+    <string name="glossary_title">Glossary</string>
+    <string name="glossary_tab_guide">Guide</string>
+    <string name="glossary_tab_tiles">Tiles</string>
+    <string name="glossary_tab_enemies">Enemies</string>
+    <string name="glossary_tab_items">Items</string>
+    <string name="glossary_tab_gods">Gods</string>
+
+    <string name="glossary_guide_body">Goal: clear as many rooms as possible without dying.\n\nControls:\n• Tap a cell — step one hex toward it.\n• Tap an enemy — highlight its attack zone.\n• Inventory slot — grenade throw mode, then tap a cell.\n\nRooms:\n• Green entrance — back to parent room.\n• Yellow exits — left / right on the level tree.\n• Altar — choose a prayer (run-long bonus).\n\nIce:\n• Player skips one turn.\n• Enemies on ice freeze after a step but wake if you step on ice nearby.\n\nTip: study the enemy attack zone before you move.</string>
+
+    <string name="glossary_tile_concrete">Normal floor. Safe.</string>
+    <string name="glossary_tile_ice">Blue ice. You skip your next turn. Enemies on ice freeze after moving.</string>
+    <string name="glossary_tile_lava">Red lava. Death on entry (except Ariamis prayer).</string>
+    <string name="glossary_tile_obsidian">Purple obsidian. Frozen lava after a cryo grenade.</string>
+    <string name="glossary_tile_wall">Black wall. Impassable.</string>
+    <string name="glossary_tile_entrance">Green entrance. Return to the previous room.</string>
+    <string name="glossary_tile_exit">Yellow exit. Enter a child room.</string>
+    <string name="glossary_tile_altar">Bright altar. Prayer: bonus and cell becomes concrete.</string>
+
+    <string name="glossary_name_scout">Scout</string>
+    <string name="glossary_name_lancer">Lancer</string>
+    <string name="glossary_name_shock">Shock core</string>
+    <string name="glossary_name_unknown">Unknown</string>
+    <string name="glossary_name_turret">Turret</string>
+    <string name="glossary_name_concrete">Concrete</string>
+    <string name="glossary_name_ice">Ice</string>
+    <string name="glossary_name_lava">Lava</string>
+    <string name="glossary_name_obsidian">Obsidian</string>
+    <string name="glossary_name_wall">Wall</string>
+    <string name="glossary_name_entrance">Entrance</string>
+    <string name="glossary_name_exit">Exit</string>
+    <string name="glossary_name_altar">Altar</string>
+    <string name="glossary_name_grenade">Impact grenade</string>
+    <string name="glossary_name_cryo">Cryo grenade</string>
+    <string name="glossary_name_molotov">Molotov cocktail</string>
+    <string name="glossary_name_exterminator">Exterminator</string>
+    <string name="glossary_name_stasis">Stasis core</string>
+    <string name="glossary_name_phase">Phase pulse</string>
+
+    <string name="death_killer_label">Destroyed by: %1$s</string>
+    <string name="death_rooms">Death. Rooms cleared: %1$d</string>
+    <string name="death_killer_self">Self-inflicted blast</string>
+    <string name="death_killer_unknown">The Unknown</string>
+    <string name="death_killer_unknown_desc">Cause of death could not be determined.</string>
+
+    <string name="glossary_enemy_scout">Red drone. Attacks only adjacent cells (range 1).</string>
+    <string name="glossary_enemy_lancer">Orange bot. Ray 2 cells along one of 6 lines.</string>
+    <string name="glossary_enemy_shock">White orb. Attacks cells within radius 1.</string>
+    <string name="glossary_enemy_unknown">Green creature. Moves every other turn. Resists ice/lava/cryo/molotov. Attacks radius 1.</string>
+    <string name="glossary_enemy_turret">Purple turret. Does not move. Ray 4 cells along one of 6 lines.</string>
+
+    <string name="glossary_item_grenade">Lethal blast in radius.</string>
+    <string name="glossary_item_cryo">Ice effect.</string>
+    <string name="glossary_item_molotov">Lethal burn in radius.</string>
+    <string name="glossary_item_shock">Stuns for 3 turns.</string>
+    <string name="glossary_item_exterminator">Line shot 4 cells, every 2 turns. Does not stack. Drops from turrets.</string>
+    <string name="glossary_item_stasis">Stuns all enemies in radius 2 for 2 turns.</string>
+    <string name="glossary_item_phase">Line damage 3 cells, consumed on use.</string>
+
+    <string name="glossary_gods_body">Imohvee — +1 grenade throw range.\n\nDeus ex Machina — +2 inventory slots and 2 grenades.\n\nAriamis — immunity to lava and ice.\n\nEach altar prayer works once; the altar disappears after choice.</string>
+
+    <string name="glossary_text">See tabs below.</string>
+    <string name="achievements_title">Achievements</string>
+    <string name="achievements_placeholder">Game achievements will appear here later.</string>
+    <string name="common_back">Back</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_space">#FF070A12</color>
+    <color name="bg_surface">#FF0C101A</color>
+    <color name="bg_panel">#DD141C28</color>
+    <color name="bg_scrim">#88000000</color>
+    <color name="bg_chip">#66000000</color>
+    <color name="text_main">#FFEAF2FF</color>
+    <color name="text_dim">#FF9AA7C0</color>
+
+    <color name="neon_cyan">#FF00F6FF</color>
+    <color name="neon_purple">#FFB05CFF</color>
+    <color name="neon_green">#FF6DFF7A</color>
+    <color name="neon_red">#FFFF4D6D</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

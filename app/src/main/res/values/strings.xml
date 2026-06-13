@@ -1,0 +1,150 @@
+<resources>
+    <string name="app_name">TitasAene</string>
+
+    <string name="game_title">TITAS AENE</string>
+    <string name="game_subtitle">Прототип стратегического тактического рогалика</string>
+
+    <string name="menu_start">Старт игры</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_achievements">Достижения</string>
+    <string name="menu_exit">Выход</string>
+    <string name="menu_glossary">Глоссарий</string>
+    <string name="menu_tutorial">Обучение</string>
+    <string name="menu_hint">Неизвестность преследуется тобой</string>
+
+    <string name="tutorial_title">Обучение</string>
+    <string name="tutorial_progress">Шаг %1$d из %2$d</string>
+    <string name="tutorial_next">Далее</string>
+    <string name="tutorial_prev">Назад</string>
+    <string name="tutorial_start_practice">Практика в игре</string>
+    <string name="tutorial_skip_to_practice">Сразу к практике</string>
+    <string name="tutorial_done_title">Обучение пройдено</string>
+    <string name="tutorial_done_body">Вы освоили основы. В полной игре комнаты случайны, врагов больше, а алтари дают молитвы на весь забег.</string>
+    <string name="tutorial_to_menu">В меню</string>
+    <string name="tutorial_play_full">Полная игра</string>
+
+    <string name="tutorial_slide1_title">Цель забега</string>
+    <string name="tutorial_slide1_body">Пройдите как можно больше комнат, не погибнув. Каждая комната — гексагональное поле с врагами, ловушками и выходами.</string>
+    <string name="tutorial_slide2_title">Шаг по полю</string>
+    <string name="tutorial_slide2_body">Тап по клетке — шаг на 1 гекс к цели. Нельзя проходить сквозь стены и лаву (если нет защиты).</string>
+    <string name="tutorial_slide3_title">Изучите врага</string>
+    <string name="tutorial_slide3_body">Тап по врагу подсвечивает зону его атаки. Сначала смотрите угрозу, потом делайте шаг.</string>
+    <string name="tutorial_slide4_title">Комнаты и выходы</string>
+    <string name="tutorial_slide4_body">Зелёный вход — назад к родительской комнате. Жёлтые выходы — влево / вправо по дереву уровней. В практике нужно дойти до жёлтого выхода.</string>
+    <string name="tutorial_slide5_title">Лёд</string>
+    <string name="tutorial_slide5_body">Синий лёд: вы пропускаете следующий ход. Враги на льду замирают после движения, но просыпаются, если вы встали на лёд рядом.</string>
+    <string name="tutorial_slide6_title">Гранаты</string>
+    <string name="tutorial_slide6_body">Слот инвентаря внизу — режим броска: нажмите предмет, затем тап по клетке в радиусе.</string>
+    <string name="tutorial_slide7_title">Алтарь и боги</string>
+    <string name="tutorial_slide7_body">На алтаре выберите молитву — бонус на весь забег. После выбора алтарь исчезает. Подробности — во вкладке «Боги» глоссария.</string>
+    <string name="tutorial_slide8_title">Практика</string>
+    <string name="tutorial_slide8_body">Сейчас откроется учебная комната. Подсказки внизу подскажут, что сделать. Можно вернуться в меню в любой момент.</string>
+
+    <string name="tutorial_practice_0">Сделайте шаг: тапните соседнюю клетку.</string>
+    <string name="tutorial_practice_1">Тапните по красному разведчику — увидите зону атаки.</string>
+    <string name="tutorial_practice_2">Сделайте безопасный шаг, обходя угрозу.</string>
+    <string name="tutorial_practice_3">Нажмите слот «%1$s», затем тап по клетке для броска.</string>
+    <string name="tutorial_practice_4">Наступите на синий лёд (пропустите ход).</string>
+    <string name="tutorial_practice_5">Дойдите до жёлтого выхода.</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_neon_grid">Неоновая сетка</string>
+    <string name="settings_haptics">Вибрация (в разработке)</string>
+    <string name="settings_field_animations">Анимации полей</string>
+    <string name="settings_neon_intensity">Интенсивность неона</string>
+    <string name="settings_dark_theme">Тёмная тема</string>
+    <string name="settings_language">Язык</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_en">English</string>
+
+    <string name="inv_grenade">Граната</string>
+    <string name="inv_cryo">Крио</string>
+    <string name="inv_molotov">Молотов</string>
+    <string name="inv_shock">Шок</string>
+    <string name="inv_exterminator">Истреб</string>
+    <string name="inv_stasis">Статис</string>
+    <string name="inv_phase">Фаза</string>
+
+    <string name="game_prayer_title">Алтарь Гартуира</string>
+    <string name="game_prayer_prompt">Выберите молитву:</string>
+    <string name="game_prayer_0">Имохвее: +1 к дальности броска гранат</string>
+    <string name="game_prayer_1">Бог из Машины: +2 слота инвентаря и 2 гранаты</string>
+    <string name="game_prayer_2">Ариамис: резист к лаве и льду</string>
+
+    <string name="ending_dogma_title">Догмат Фортнашалла</string>
+    <string name="true_the_war_what_killed_the_world">TITAS AENE — не имя бога и не девиз армии. Это метка на сейфе, который мир давно забыл открыть.\n\nФортнашалл записал: «Истинная война — та, что убила мир». Не битвы на поверхности, а то, что спрятали под ней. Лаборатория под руинами — последний архив цивилизации, которую мы называем древней.\n\nТы спустился сюда не за славой. Каждая комната выше — слой пыли на лжи, которую мир принял за историю. В центре — плита с догматом: правда о том, кто развязал войну, стер весь мир и оставил нас жить на кладбище.\n\nТеперь правда в твоих руках.</string>
+    <string name="ending_choice_spread_truth">Выйти из лаборатории и разнести правду в мир.</string>
+    <string name="ending_choice_guard_secret">Уничтожить данные и остаться в лаборатории охранять тайну.</string>
+    <string name="ending_result_spread_truth">Ты поднялся на поверхность с плитой Фортнашалла. Мир услышит, какая война убила его — и кто остался в живых, чтобы это скрывать.</string>
+    <string name="ending_result_guard_secret">Данные сгорели. Ты остался в тишине лаборатории — последний страж тайны, которую мир, возможно, не готов принять.</string>
+
+    <string name="game_to_menu">В меню</string>
+    <string name="game_glossary">?</string>
+
+    <string name="glossary_title">Глоссарий</string>
+    <string name="glossary_tab_guide">Гайд</string>
+    <string name="glossary_tab_tiles">Ячейки</string>
+    <string name="glossary_tab_enemies">Враги</string>
+    <string name="glossary_tab_items">Предметы</string>
+    <string name="glossary_tab_gods">Боги</string>
+
+    <string name="glossary_guide_body">Цель: пройти как можно больше комнат, не погибнув.\n\nУправление:\n• Тап по клетке — шаг на 1 гекс к цели.\n• Тап по врагу — подсветка зоны его атаки.\n• Слот инвентаря — режим броска гранаты, затем тап по клетке.\n\nКомнаты:\n• Зелёный вход — назад к родительской комнате.\n• Жёлтые выходы — влево / вправо по дереву уровней.\n• Алтарь — выбор молитвы (бонус на весь забег).\n\nЛёд:\n• Игрок замирает на 1 ход.\n• Враги на льду замирают после шага, но просыпаются, если вы встали на лёд рядом с ними.\n\nСовет: сначала изучите зону атаки врага, потом делайте шаг.</string>
+
+    <string name="glossary_tile_concrete">Обычный пол. Безопасно.</string>
+    <string name="glossary_tile_ice">Синий лёд. Вы пропускаете следующий ход. Враги на льду замирают после движения.</string>
+    <string name="glossary_tile_lava">Красная лава. Смерть при входе (кроме молитвы Ариамис).</string>
+    <string name="glossary_tile_obsidian">Фиолетовый обсидиан. Застывшая лава после крио-гранаты.</string>
+    <string name="glossary_tile_wall">Чёрная стена. Непроходима.</string>
+    <string name="glossary_tile_entrance">Зелёный вход. Возврат в предыдущую комнату.</string>
+    <string name="glossary_tile_exit">Жёлтый выход. Переход в дочернюю комнату.</string>
+    <string name="glossary_tile_altar">Светлый алтарь. Молитва: бонус и клетка становится бетоном.</string>
+
+    <string name="glossary_name_scout">Разведчик</string>
+    <string name="glossary_name_lancer">Воитель</string>
+    <string name="glossary_name_shock">Шоковое ядро</string>
+    <string name="glossary_name_unknown">Неизвестное</string>
+    <string name="glossary_name_turret">Турель</string>
+    <string name="glossary_name_concrete">Бетон</string>
+    <string name="glossary_name_ice">Лёд</string>
+    <string name="glossary_name_lava">Лава</string>
+    <string name="glossary_name_obsidian">Обсидиан</string>
+    <string name="glossary_name_wall">Стена</string>
+    <string name="glossary_name_entrance">Вход</string>
+    <string name="glossary_name_exit">Выход</string>
+    <string name="glossary_name_altar">Алтарь</string>
+    <string name="glossary_name_grenade">Ударная граната</string>
+    <string name="glossary_name_cryo">Крио граната</string>
+    <string name="glossary_name_molotov">Коктейль молотова</string>
+    <string name="glossary_name_exterminator">Истребитель</string>
+    <string name="glossary_name_stasis">Статис-ядро</string>
+    <string name="glossary_name_phase">Фазовый импульс</string>
+
+    <string name="death_killer_label">Уничтожил: %1$s</string>
+    <string name="death_rooms">Смерть. Пройдено комнат: %1$d</string>
+    <string name="death_killer_self">Собственный взрыв</string>
+    <string name="death_killer_unknown">Неизвестность</string>
+    <string name="death_killer_unknown_desc">Причина гибели не установлена.</string>
+
+    <string name="glossary_enemy_scout">Красный дрон. Бьёт только в соседнюю клетку (дистанция 1).</string>
+    <string name="glossary_enemy_lancer">Оранжевый бот. Луч на 2 клетки по одной из 6 линий.</string>
+    <string name="glossary_enemy_shock">Белая сфера. Атакует клетки в радиусе 1 вокруг себя.</string>
+    <string name="glossary_enemy_unknown">Зелёное существо. Ходит через ход. Резист лёд/лава/крио/молотов. Атака в радиусе 1.</string>
+    <string name="glossary_enemy_turret">Фиолетовая турель. Не ходит. Луч на 4 клетки по одной из 6 линий.</string>
+
+    <string name="glossary_item_grenade">Смертельный взрыв в радиусе.</string>
+    <string name="glossary_item_cryo">Имеет ледяной эффект.</string>
+    <string name="glossary_item_molotov">Смертельный урон с эффектом горения в радиусе.</string>
+    <string name="glossary_item_shock">Оглушает на 3 хода.</string>
+    <string name="glossary_item_exterminator">Линейный выстрел на 4 клетки, раз в 2 хода. Не стакается. Падает с турелей.</string>
+    <string name="glossary_item_stasis">Стан всех врагов в радиусе 2 на 2 хода.</string>
+    <string name="glossary_item_phase">Линейный урон на 3 клетки, расходуется.</string>
+
+    <string name="glossary_gods_body">Имохвее — +1 к дальности броска гранат.\n\nБог из Машины — +2 слота инвентаря и 2 гранаты.\n\nАриамис — иммунитет к лаве и льду.\n\nМолитва срабатывает один раз за алтарь; после выбора алтарь исчезает.</string>
+
+    <string name="glossary_text">См. вкладки ниже.</string>
+
+    <string name="achievements_title">Достижения</string>
+    <string name="achievements_placeholder">Позже здесь будут достижения игры.</string>
+
+    <string name="common_back">Назад</string>
+</resources>
